@@ -2,9 +2,9 @@
 
 ## Design
 
-- [] Generate icons
+- Generate icons
 
 
 ## Development
 
-- [] Integrate dependencies
+- Integrate dependencies
