@@ -8,7 +8,6 @@ layout/
 -    emergency_tab.xml    to edit the xml code (add buttons and stuff) for the emergency tab
 -    location_tab.xml     to edit the xml code (add buttons and stuff) for the location tab
 -    settings_tab.xml     to edit the xml code (add buttons and stuff) for the settings tab
--    tool_bar.xml         to edit the xml code (add buttons and stuff) for the toolbar (upper part) tab
 
 values/
 - colors.xml   to edit colors (in case you need to add them, declare them there as hex and then call the variable)
