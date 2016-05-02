@@ -14,4 +14,3 @@ values/
 - colors.xml   to edit colors (in case you need to add them, declare them there as hex and then call the variable)
 - strings.xml  same as colors but for strings.
 
-In MainActivity, I think the only change required is to make the app title or adjust it so prints the result of the json query (either using a textview or toolbar.setTitle)
